@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>IELTS Reading: The Importance of Children's Play | IELTS Reading Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-body: #f0f4fa;
+            --text-primary: #1a2c3e;
+            --b1-color: #e6b422;
+            --b2-color: #2c9c6e;
+            --c1-color: #d45c8c;
+            --c2-color: #9b59b6;
+            --border-light: #e9edf2;
+            --quiz-bg: #ffffff;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #eef2f9;
+            height: 100vh;
+            overflow: hidden;
+            font-size: 0.8rem;
+            color: #1e2f3c;
+        }
+        .dashboard { display: flex; height: 100%; width: 100%; }
+        .reading-section {
+            width: 50%;
+            background: #fff;
+            overflow-y: auto;
+            padding: 2rem;
+            border-right: 1px solid var(--border-light);
+        }
+        .quiz-section {
+            width: 50%;
+            background: #f8fafd;
+            overflow-y: auto;
+            padding: 2rem 1.8rem;
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+
+        h1 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1f3b4c, #2c5a6e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+        .brand-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #f1f5f9;
+            padding: 5px 14px;
+            border-radius: 60px;
+            font-weight: 500;
+            font-size: 0.7rem;
+            color: #1e5f7a;
+            text-decoration: none;
+            transition: 0.2s;
+            margin-bottom: 1rem;
+        }
+        .brand-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 0.5rem 0 1rem;
+        }
+        p {
+            font-family: 'Merriweather', serif;
+            font-size: 0.75rem;
+            line-height: 1.6;
+            margin-bottom: 0.9rem;
+            text-align: justify;
+        }
+        .vocab-table {
+            width: 100%; border-collapse: collapse; margin: 2rem 0; background: white; border-radius: 24px;
+            overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.04); font-size: 0.65rem;
+        }
+        .vocab-table th { background: linear-gradient(135deg, #1f3e48, #2c5a6e); color: white; padding: 10px 8px; font-weight: 600; font-size: 0.7rem; }
+        .vocab-table td { padding: 8px 8px; border-bottom: 1px solid #eef2f8; }
+        .level-badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.55rem; font-weight: 600; margin-left: 6px; }
+
+        .quiz-card {
+            background: var(--quiz-bg);
+            border-radius: 20px;
+            margin-bottom: 24px;
+            padding: 1rem 1.3rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03), 0 1px 2px rgba(0,0,0,0.05);
+            border: 1px solid #eef2f8;
+        }
+        .section-title {
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.9rem;
+            color: #1f3e48;
+            border-left: 4px solid #2c9c6e;
+            padding-left: 12px;
+        }
+        .instruction-text {
+            background: #f0f4fa;
+            padding: 8px 12px;
+            border-radius: 16px;
+            font-size: 0.7rem;
+            margin-bottom: 18px;
+            color: #2c5a6e;
+            font-weight: 500;
+        }
+        .notes-structure {
+            font-size: 0.75rem;
+            line-height: 1.7;
+        }
+        .notes-structure h3 {
+            font-size: 0.8rem;
+            margin: 12px 0 4px;
+            color: #1f3e48;
+        }
+        .notes-structure ul {
+            margin-left: 1.5rem;
+            list-style: none;
+        }
+        .notes-structure li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .blank-input {
+            display: inline-block;
+            width: 130px;
+            margin-left: 6px;
+            vertical-align: middle;
+        }
+        .blank-input input {
+            width: 100%;
+            padding: 4px 8px;
+            font-size: 0.7rem;
+            border-radius: 30px;
+            border: 1.5px solid #cfdfed;
+            background: white;
+            text-align: center;
+        }
+        .sub-bullet {
+            margin-left: 2rem;
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
+        }
+        .truefalse-group {
+            margin-bottom: 20px;
+            background: #ffffff;
+            padding: 8px 14px;
+            border-radius: 20px;
+        }
+        .tf-question {
+            font-weight: 500;
+            margin-bottom: 8px;
+            font-size: 0.75rem;
+        }
+        .tf-options {
+            display: flex;
+            gap: 18px;
+            margin-left: 8px;
+        }
+        .tf-options label {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.7rem;
+            cursor: pointer;
+        }
+        .btn-submit {
+            background: #2c9c6e;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.2s;
+            margin-top: 8px;
+        }
+        .btn-submit:hover { background: #237d56; transform: scale(0.98); }
+        .score-area {
+            background: linear-gradient(105deg, #1f3e48, #17323b);
+            border-radius: 40px;
+            padding: 10px 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+        .reset-quiz {
+            background: rgba(255,255,245,0.2);
+            border: none;
+            color: white;
+            border-radius: 40px;
+            padding: 5px 14px;
+            cursor: pointer;
+            font-size: 0.7rem;
+        }
+        .explanation-box {
+            background: #eef2f9;
+            border-radius: 16px;
+            padding: 10px 14px;
+            font-size: 0.7rem;
+            margin-top: 12px;
+            border-left: 4px solid #2c9c6e;
+            display: none;
+            line-height: 1.5;
+        }
+        .explanation-box.show { display: block; }
+        .word-detail {
+            background: #fff2df;
+            border-radius: 14px;
+            padding: 5px 10px;
+            margin-top: 8px;
+            font-size: 0.65rem;
+        }
+        @media (max-width: 950px) {
+            body { overflow: auto; height: auto; }
+            .dashboard { flex-direction: column; }
+            .reading-section, .quiz-section { width: 100%; height: auto; border-right: none; }
+        }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <!-- LEFT: READING PASSAGE (highlight removed) -->
+    <div class="reading-section">
+        <div style="text-align:center;">
+            <h1><i class="fas fa-child"></i> The Importance of Children's Play</h1>
+            <div class="brand-group">
+                <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fas fa-graduation-cap"></i> Nguyễn Văn Thắng - Academic Reading</a>
+            </div>
+        </div>
+
+        <!-- PASSAGE TEXT without any vocabulary highlights -->
+        <p><strong>READING PASSAGE 1</strong><br>You should spend about 20 minutes on Questions 1-13, which are based on Reading Passage 1 below.</p>
+        <p><strong>THE IMPORTANCE OF CHILDREN'S PLAY</strong></p>
+        <p>Brick by brick, six-year-old Alice is building a magical kingdom. Imagining fairy-tale turrets and fire-breathing dragons, wicked witches and gallant heroes, she's creating an enchanting world. Although she isn't aware of it, this fantasy is helping her take her first steps towards her capacity for creativity and so it will have important repercussions in her adult life.</p>
+        <p>Minutes later, Alice has abandoned the kingdom in favour of playing schools with her younger brother. When she bosses him around as his 'teacher', she's practising how to regulate her emotions through pretence. Later on, when they tire of this and settle down with a board game, she's learning about the need to follow rules and take turns with a partner.</p>
+        <p>'Play in all its rich variety is one of the highest achievements of the human species,' says Dr David Whitebread from the Faculty of Education at the University of Cambridge, UK. 'It underpins how we develop as intellectual, problem-solving adults and is crucial to our success as a highly adaptable species.'</p>
+        <p>Recognising the importance of play is not new: over two millennia ago, the Greek philosopher Plato extolled its virtues as a means of developing skills for adult life, and ideas about play-based learning have been developing since the 19th century.</p>
+        <p>But we live in changing times, and Whitebread is mindful of a worldwide decline in play, pointing out that over half the people in the world now live in cities. 'The opportunities for free play, which I experienced almost every day of my childhood, are becoming increasingly scarce,' he says. Outdoor play is curtailed by perceptions of risk to do with traffic, as well as parents' increased wish to protect their children from being the victims of crime, and by the emphasis on 'earlier is better' which is leading to greater competition in academic learning and schools.</p>
+        <p>International bodies like the United Nations and the European Union have begun to develop policies concerned with children's right to play, and to consider implications for leisure facilities and educational programmes. But what they often lack is the evidence to base policies on.</p>
+        <p>'The type of play we are interested in is child-initiated, spontaneous and unpredictable -- but, as soon as you ask a five-year-old "to play", then you as the researcher have intervened,' explains Dr Sara Baker. 'And we want to know what the long-term impact of play is. It's a real challenge.'</p>
+        <p>Dr Jenny Gibson agrees, pointing out that although some of the steps in the puzzle of how and why play is important have been looked at, there is very little data on the impact it has on the child's later life.</p>
+        <p>Now, thanks to the university's new Centre for Research on Play in Education, Development and Learning (PEDAL), Whitebread, Baker, Gibson and a team of researchers hope to provide evidence on the role played by play in how a child develops.</p>
+        <p>'A strong possibility is that play supports the early development of children's self-control,' explains Baker. 'This is our ability to develop awareness of our own thinking processes -- it influences how effectively we go about undertaking challenging activities.'</p>
+        <p>In a study carried out by Baker with toddlers and young pre-schoolers, she found that children with greater self-control solved problems more quickly when exploring an unfamiliar set-up requiring scientific reasoning. 'This sort of evidence makes us think that giving children the chance to play will make them more successful problem solvers in the long run.'</p>
+        <p>If playful experiences do facilitate this aspect of development, say the researchers, it could be extremely significant for educational practices, because the ability to self regulate has been shown to be a key predictor of academic performance.</p>
+        <p>Gibson adds: 'Playful behaviour is also an important indicator of healthy social and emotional development. In my previous research, I investigated how observing children at play can give us important clues about their well-being and can even be useful in the diagnosis of neurodevelopmental disorders like autism.'</p>
+        <p>Whitebread's recent research has involved developing a play-based approach to supporting children's writing. 'Many primary school children find writing difficult, but we showed in a previous study that a playful stimulus was far more effective than an instructional one.' Children wrote longer and better-structured stories when they first played with dolls representing characters in the story. In the latest study, children first created their story with Lego *, with similar results. 'Many teachers commented that they had always previously had children saying they didn't know what to write about. With the Lego building, however, not a single child said this through the whole year of the project.'</p>
+        <p>Whitebread, who directs PEDAL, trained as a primary school teacher in the early 1970s, when, as he describes, 'the teaching of young children was largely a quiet backwater, untroubled by any serious intellectual debate or controversy.' Now, the landscape is very different, with hotly debated topics such as school starting age.</p>
+        <p>'Somehow the importance of play has been lost in recent decades. It's regarded as something trivial, or even as something negative that contrasts with "work". Let's not lose sight of its benefits, and the fundamental contributions it makes to human achievements in the arts, sciences and technology. Let's make sure children have a rich diet of play experiences.'</p>
+        <p><em>* Lego: coloured plastic building blocks and other pieces that can be joined together</em></p>
+
+        <!-- vocabulary table remains for reference -->
+        <table class="vocab-table" id="vocab-table">
+            <thead><tr><th>📖 Word</th><th>🔊 IPA</th><th>🇻🇳 Meaning</th><th>🔁 Synonyms</th></tr></thead>
+            <tbody id="vocab-table-body"></tbody>
+        </table>
+    </div>
+
+    <!-- RIGHT: QUIZ SECTION -->
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-chart-line"></i> IELTS READING SCORE</span>
+            <span id="scoreDisplay">0 / 13</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div id="quiz-container"></div>
+    </div>
+</div>
+
+<script>
+    // ------------------- VOCABULARY DATA (for reference table only) ------------------
+    const vocabulary = [
+        { w: "capacity", lvl: "b2", en: "ability to do something", vn: "khả năng", syn: "capability, aptitude", ipa: "/kəˈpæs.ə.ti/", context: "capacity for creativity" },
+        { w: "creativity", lvl: "b2", en: "use of imagination to create", vn: "sự sáng tạo", syn: "inventiveness, originality", ipa: "/ˌkriː.eɪˈtɪv.ə.ti/", context: "capacity for creativity" },
+        { w: "repercussions", lvl: "c1", en: "unintended consequences", vn: "hậu quả", syn: "ramifications, fallout", ipa: "/ˌriː.pəˈkʌʃ.ənz/", context: "important repercussions in adult life" },
+        { w: "pretence", lvl: "b2", en: "act of pretending", vn: "sự giả vờ", syn: "make-believe, acting", ipa: "/prɪˈtens/", context: "regulate emotions through pretence" },
+        { w: "rules", lvl: "b1", en: "set of guidelines", vn: "quy tắc", syn: "regulations, principles", ipa: "/ruːlz/", context: "follow rules and take turns" },
+        { w: "underpins", lvl: "c1", en: "supports or forms basis", vn: "củng cố", syn: "supports, bolsters", ipa: "/ˌʌn.dəˈpɪnz/", context: "underpins how we develop" },
+        { w: "adaptable", lvl: "b2", en: "able to adjust", vn: "có thể thích nghi", syn: "flexible, versatile", ipa: "/əˈdæp.tə.bəl/", context: "highly adaptable species" },
+        { w: "extolled", lvl: "c1", en: "praised highly", vn: "ca ngợi", syn: "lauded, acclaimed", ipa: "/ɪkˈstəʊld/", context: "Plato extolled its virtues" },
+        { w: "cities", lvl: "b1", en: "large towns", vn: "thành phố", syn: "urban centres, metropolises", ipa: "/ˈsɪt.iːz/", context: "live in cities" },
+        { w: "scarce", lvl: "c1", en: "in short supply", vn: "khan hiếm", syn: "rare, limited", ipa: "/skeəs/", context: "opportunities scarce" },
+        { w: "curtailed", lvl: "c1", en: "reduced or restricted", vn: "cắt giảm", syn: "limited, shortened", ipa: "/kɜːˈteɪld/", context: "outdoor play is curtailed" },
+        { w: "traffic", lvl: "b2", en: "vehicles on road", vn: "giao thông", syn: "vehicles, congestion", ipa: "/ˈtræf.ɪk/", context: "risk to do with traffic" },
+        { w: "crime", lvl: "b2", en: "illegal activities", vn: "tội phạm", syn: "offence, lawbreaking", ipa: "/kraɪm/", context: "victims of crime" },
+        { w: "competition", lvl: "b2", en: "rivalry", vn: "cạnh tranh", syn: "contest, rivalry", ipa: "/ˌkɒm.pəˈtɪʃ.ən/", context: "greater competition in schools" },
+        { w: "evidence", lvl: "b2", en: "proof or facts", vn: "bằng chứng", syn: "proof, data", ipa: "/ˈev.ɪ.dəns/", context: "lack evidence to base policies" },
+        { w: "spontaneous", lvl: "c1", en: "unplanned, natural", vn: "tự phát", syn: "impromptu, instinctive", ipa: "/spɒnˈteɪ.ni.əs/", context: "child-initiated, spontaneous" },
+        { w: "intervened", lvl: "b2", en: "became involved", vn: "can thiệp", syn: "interfered, stepped in", ipa: "/ˌɪn.təˈviːnd/", context: "you as researcher have intervened" },
+        { w: "life", lvl: "b1", en: "existence from birth", vn: "cuộc sống", syn: "existence, lifetime", ipa: "/laɪf/", context: "child's later life" },
+        { w: "self-control", lvl: "b2", en: "ability to control emotions", vn: "tự kiểm soát", syn: "restraint, discipline", ipa: "/ˌself.kənˈtrəʊl/", context: "development of self-control" },
+        { w: "academic", lvl: "b2", en: "related to education", vn: "học thuật", syn: "educational, scholarly", ipa: "/ˌæk.əˈdem.ɪk/", context: "academic performance" },
+        { w: "well-being", lvl: "b2", en: "state of comfort", vn: "hạnh phúc", syn: "welfare, health", ipa: "/ˌwelˈbiː.ɪŋ/", context: "clues about well-being" },
+        { w: "diagnosis", lvl: "c1", en: "identification of disorder", vn: "chẩn đoán", syn: "detection, analysis", ipa: "/ˌdaɪ.əɡˈnəʊ.sɪs/", context: "diagnosis of neurodevelopmental disorders" },
+        { w: "neurodevelopmental", lvl: "c2", en: "relating to brain growth", vn: "phát triển thần kinh", syn: "brain development", ipa: "/ˌnjʊə.rəʊ.dɪˈvel.əp.men.təl/", context: "neurodevelopmental disorders" },
+        { w: "stimulus", lvl: "c1", en: "something that provokes activity", vn: "tác nhân kích thích", syn: "encouragement, spur", ipa: "/ˈstɪm.jə.ləs/", context: "playful stimulus" },
+        { w: "instructional", lvl: "c1", en: "intended to teach", vn: "mang tính hướng dẫn", syn: "educational, informative", ipa: "/ɪnˈstrʌk.ʃən.əl/", context: "instructional one" },
+        { w: "trivial", lvl: "b2", en: "unimportant", vn: "tầm thường", syn: "insignificant, minor", ipa: "/ˈtrɪv.i.əl/", context: "regarded as trivial" },
+        { w: "fundamental", lvl: "c1", en: "basic and essential", vn: "cơ bản", syn: "essential, primary", ipa: "/ˌfʌn.dəˈmen.təl/", context: "fundamental contributions" }
+    ];
+
+    // Build vocabulary table
+    const tbodyElem = document.getElementById("vocab-table-body");
+    vocabulary.forEach(item => {
+        const badge = `<span class="level-badge" style="background:var(--${item.lvl}-color);color:white;">${item.lvl.toUpperCase()}</span>`;
+        tbodyElem.innerHTML += `<tr><td><b style="color:var(--${item.lvl}-color)">${item.w}</b> ${badge}</td><td><i>${item.ipa}</i></td><td><b>${item.vn}</b></td><td>${item.syn}</td></tr>`;
+    });
+
+    // ----- QUIZ DATA (answers based on passage) -----
+    const correctAnswers = {
+        q1: "creativity", q2: "rules", q3: "cities", q4: "traffic", q5: "crime",
+        q6: "competition", q7: "evidence", q8: "life",
+        q9: "TRUE", q10: "TRUE", q11: "NOT GIVEN", q12: "FALSE", q13: "TRUE"
+    };
+    let userAnswers = {
+        q1:"",q2:"",q3:"",q4:"",q5:"",q6:"",q7:"",q8:"",
+        q9:"",q10:"",q11:"",q12:"",q13:""
+    };
+    let submitted = false;
+
+    function renderQuiz() {
+        const container = document.getElementById('quiz-container');
+        if(!container) return;
+
+        // Notes structure (exactly as per original but with plain text)
+        let notesHtml = `<div class="quiz-card">
+            <div class="section-title">📝 Questions 1–8</div>
+            <div class="instruction-text">Complete the notes below.<br>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer:<br>Write your answers in boxes 1-8 on your answer sheet.</div>
+            <div class="notes-structure">
+                <h3>Children's play</h3>
+                <h3>Uses of children’s play</h3>
+                <ul>
+                    <li>• building a ‘magical kingdom’ may help develop <span class="blank-input"><input type="text" id="inp-1" placeholder="1" ${submitted ? 'disabled' : ''} value="${userAnswers.q1}"></span></li>
+                    <li>• board games involve <span class="blank-input"><input type="text" id="inp-2" placeholder="2" ${submitted ? 'disabled' : ''} value="${userAnswers.q2}"></span> and turn-taking</li>
+                </ul>
+                <h3>Recent changes affecting children’s play</h3>
+                <ul>
+                    <li>• populations of <span class="blank-input"><input type="text" id="inp-3" placeholder="3" ${submitted ? 'disabled' : ''} value="${userAnswers.q3}"></span> have grown</li>
+                    <li>• opportunities for free play are limited due to:</li>
+                </ul>
+                <div class="sub-bullet">- fear of <span class="blank-input"><input type="text" id="inp-4" placeholder="4" ${submitted ? 'disabled' : ''} value="${userAnswers.q4}"></span></div>
+                <div class="sub-bullet">- fear of <span class="blank-input"><input type="text" id="inp-5" placeholder="5" ${submitted ? 'disabled' : ''} value="${userAnswers.q5}"></span></div>
+                <div class="sub-bullet">- increased <span class="blank-input"><input type="text" id="inp-6" placeholder="6" ${submitted ? 'disabled' : ''} value="${userAnswers.q6}"></span> in schools</div>
+                <h3>International policies on children’s play</h3>
+                <ul>
+                    <li>• it is difficult to find <span class="blank-input"><input type="text" id="inp-7" placeholder="7" ${submitted ? 'disabled' : ''} value="${userAnswers.q7}"></span> to support new policies</li>
+                    <li>• research needs to study the impact of play on the rest of the child’s <span class="blank-input"><input type="text" id="inp-8" placeholder="8" ${submitted ? 'disabled' : ''} value="${userAnswers.q8}"></span></li>
+                </ul>
+            </div>
+            <div id="exp-notes" class="explanation-box"></div>
+        </div>`;
+
+        let tfHtml = `<div class="quiz-card">
+            <div class="section-title">🔍 Questions 9–13</div>
+            <div class="instruction-text">Do the following statements agree with the information given in the reading passage?<br>In boxes 9-13 on your answer sheet, write<br><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if the statement contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this</div>`;
+        const tfStatements = {
+            9: "Children with good self-control are known to be likely to do well at school later on.",
+            10: "The way a child plays may provide information about possible medical problems.",
+            11: "Playing with dolls was found to benefit girls' writing more than boys' writing.",
+            12: "Children had problems thinking up ideas when they first created the story with Lego.",
+            13: "People nowadays regard children's play as less significant than they did in the past."
+        };
+        for(let i=9;i<=13;i++) {
+            tfHtml += `<div class="truefalse-group" id="group-${i}">
+                <div class="tf-question"><strong>${i}.</strong> ${tfStatements[i]}</div>
+                <div class="tf-options">
+                    <label><input type="radio" name="tf${i}" value="TRUE" ${userAnswers[`q${i}`] === "TRUE" ? 'checked' : ''} ${submitted ? 'disabled' : ''}> TRUE</label>
+                    <label><input type="radio" name="tf${i}" value="FALSE" ${userAnswers[`q${i}`] === "FALSE" ? 'checked' : ''} ${submitted ? 'disabled' : ''}> FALSE</label>
+                    <label><input type="radio" name="tf${i}" value="NOT GIVEN" ${userAnswers[`q${i}`] === "NOT GIVEN" ? 'checked' : ''} ${submitted ? 'disabled' : ''}> NOT GIVEN</label>
+                </div>
+                <div id="exp-${i}" class="explanation-box"></div>
+            </div>`;
+        }
+        tfHtml += `</div>`;
+        container.innerHTML = notesHtml + tfHtml + `<button id="submitQuizBtn" class="btn-submit" ${submitted ? 'disabled' : ''}>✅ Check Answers & Show Explanations</button>`;
+
+        if(!submitted) {
+            for(let i=1;i<=8;i++) document.getElementById(`inp-${i}`).addEventListener('input', (e) => { userAnswers[`q${i}`] = e.target.value.trim().toLowerCase(); });
+            for(let i=9;i<=13;i++) {
+                const radios = document.querySelectorAll(`input[name="tf${i}"]`);
+                radios.forEach(r => r.addEventListener('change', (e) => { if(e.target.checked) userAnswers[`q${i}`] = e.target.value; }));
+            }
+            document.getElementById('submitQuizBtn').addEventListener('click', evaluateQuiz);
+        } else evaluateQuiz();
+    }
+
+    function getExplanation(q, userVal, correctVal) {
+        const explanations = {
+            1: "Paragraph 1: 'this fantasy is helping her take her first steps towards her capacity for creativity' → creativity.",
+            2: "Paragraph 2: 'learning about the need to follow rules and take turns' → rules.",
+            3: "Paragraph 5: 'over half the people in the world now live in cities' → cities.",
+            4: "Paragraph 5: 'perceptions of risk to do with traffic' → traffic.",
+            5: "Paragraph 5: 'protect their children from being the victims of crime' → crime.",
+            6: "Paragraph 5: 'greater competition in academic learning and schools' → competition.",
+            7: "Paragraph 6: 'what they often lack is the evidence to base policies on' → evidence.",
+            8: "Paragraph 8: 'very little data on the impact it has on the child's later life' → life.",
+            9: "Paragraph 12: 'the ability to self regulate has been shown to be a key predictor of academic performance' → TRUE.",
+            10: "Paragraph 14: 'observing children at play can ... be useful in the diagnosis of neurodevelopmental disorders' → TRUE (medical problems).",
+            11: "No comparison between girls and boys; passage only mentions 'children' generally → NOT GIVEN.",
+            12: "Paragraph 15: 'With the Lego building, however, not a single child said this [didn't know what to write about]' → FALSE.",
+            13: "Last paragraph: 'importance of play has been lost ... regarded as something trivial' → TRUE."
+        };
+        return explanations[q] || "Refer to passage.";
+    }
+
+    function evaluateQuiz() {
+        submitted = true;
+        let score = 0;
+        for(let i=1;i<=8;i++) {
+            const userVal = userAnswers[`q${i}`] || "";
+            const correct = correctAnswers[`q${i}`];
+            if(userVal === correct) score++;
+        }
+        for(let i=9;i<=13;i++) {
+            const userVal = userAnswers[`q${i}`] || "";
+            const correct = correctAnswers[`q${i}`];
+            if(userVal === correct) score++;
+            const expDiv = document.getElementById(`exp-${i}`);
+            if(expDiv) {
+                expDiv.innerHTML = `<strong>${userVal === correct ? '✅ Correct' : '❌ Incorrect'}</strong><br>Your: ${userVal || 'not selected'} | Correct: ${correct}<br><br><strong>📖 Explanation:</strong> ${getExplanation(i, userVal, correct)}`;
+                expDiv.classList.add('show');
+            }
+        }
+        let notesExpl = `<strong>📝 Notes (1-8) results:</strong><br>`;
+        for(let i=1;i<=8;i++) {
+            const userVal = userAnswers[`q${i}`] || "(blank)";
+            const correct = correctAnswers[`q${i}`];
+            const ok = userVal === correct;
+            notesExpl += `<div>${i}. Your: "${userVal}" → ${ok ? '✓' : '✗'} (correct: ${correct})</div>`;
+            if(!ok && userVal !== correct) notesExpl += `<div class="word-detail">💡 ${getExplanation(i, userVal, correct)}</div>`;
+            else if(ok) notesExpl += `<div class="word-detail" style="background:#e0f2e9;">✔ ${getExplanation(i, userVal, correct)}</div>`;
+        }
+        document.getElementById('exp-notes').innerHTML = notesExpl;
+        document.getElementById('exp-notes').classList.add('show');
+        document.getElementById('scoreDisplay').innerText = `${score} / 13`;
+        document.querySelectorAll('input, button').forEach(el => { if(el.id !== 'resetQuizBtn') el.disabled = true; });
+        const submitBtn = document.getElementById('submitQuizBtn'); if(submitBtn) submitBtn.disabled = true;
+    }
+
+    function resetAll() {
+        userAnswers = { q1:"",q2:"",q3:"",q4:"",q5:"",q6:"",q7:"",q8:"", q9:"",q10:"",q11:"",q12:"",q13:"" };
+        submitted = false;
+        renderQuiz();
+        document.getElementById('scoreDisplay').innerText = "0 / 13";
+    }
+
+    document.getElementById('resetQuizBtn').addEventListener('click', resetAll);
+    renderQuiz();
+</script>
+</body>
+</html>
